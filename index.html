@@ -141,6 +141,8 @@
 
   .table-wrap {
     overflow-x: auto;
+    overflow-y: auto;
+    max-height: calc(100vh - 200px);
     border-radius: 10px;
     box-shadow: 0 2px 14px rgba(0,0,0,0.09);
   }
@@ -217,7 +219,7 @@
 <header>
   <div>
     <h1>UCook — This Week's Meals</h1>
-    <div class="meta">Per serving &nbsp;·&nbsp; Generated 4 November 2026</div>
+    <div class="meta">Per serving &nbsp;·&nbsp; Generated 5 November 2026</div>
   </div>
   <div class="controls">
     <input type="search" id="search" placeholder="Search meals…" oninput="renderTable()">

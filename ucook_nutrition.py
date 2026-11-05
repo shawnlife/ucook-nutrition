@@ -374,6 +374,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   .table-wrap {
     overflow-x: auto;
+    overflow-y: auto;
+    max-height: calc(100vh - 200px);
     border-radius: 10px;
     box-shadow: 0 2px 14px rgba(0,0,0,0.09);
   }
